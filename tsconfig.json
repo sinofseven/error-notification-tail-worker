@@ -1,10 +1,11 @@
 {
+  "$schema": "./node_modules/typescript/schemas/tsconfig.schema.json",
   "compilerOptions": {
     "target": "es2024",
     "lib": ["es2024"],
     "module": "preserve",
     "moduleResolution": "bundler",
-    "types": [],
+    "types": ["@cloudflare/vitest-plugin/types"],
     "strict": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,

@@ -11,7 +11,10 @@ export default defineConfig({
     previewUrls: false,
     observability: {
       enabled: true,
-      logs: { enabled: true },
+      logs: {
+        enabled: true,
+        invocationLogs: false,
+      },
     },
     env: {
       INCOMING_WEBHOOK_URL_01: bindings.secret(),
