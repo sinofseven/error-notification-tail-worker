@@ -6,7 +6,11 @@
     "dev": "cf dev",
     "build": "cf build",
     "deploy": "cf deploy",
-    "typecheck": "cf workers types && tsc"
+    "check": "cf workers types && vp check",
+    "format": "vp fmt",
+    "test": "vp test",
+    "lint": "vp lint",
+    "typecheck": "cf workers types && vp check --no-fmt --no-lint"
   },
   "dependencies": {
     "@logtape/logtape": "^2.0.28",
